@@ -1,0 +1,5 @@
+npm install yup formik react-router-dom 
+react-pro-sidebar @fullcalendar/core 
+@fullcalendar/daygrid @fullcalendar/timegrid 
+@fullcalendar/list @nivo/core @nivo/line @nivo/pie 
+@nivo/bar @nivo/geo
